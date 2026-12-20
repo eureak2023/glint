@@ -9555,6 +9555,19 @@ msgstr ""
 
 #: crates/glint-views/src/components/settings/general.rs
 #: crates/glint-views/src/components/settings/pages.rs
+msgid "Copy and move faster"
+msgstr ""
+
+#: crates/glint-views/src/components/settings/general.rs
+msgid ""
+"Glint copies small files and folders between this PC's SSDs itself, several "
+"at a time, and moves files to another place on their drive at once. Big "
+"copies, folders to move, and what needs a question are left to Windows. Off, "
+"Windows does all of it"
+msgstr ""
+
+#: crates/glint-views/src/components/settings/general.rs
+#: crates/glint-views/src/components/settings/pages.rs
 msgid "Check each copy the queue makes"
 msgstr ""
 

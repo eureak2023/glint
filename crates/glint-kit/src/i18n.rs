@@ -176,6 +176,7 @@ mod tests {
         assert_eq!(in_(Language::Ru, &["a", "b", "c"]), "a, b и c");
         assert_eq!(in_(Language::Es, &["a", "b", "c"]), "a, b y c");
         assert_eq!(in_(Language::Pl, &["a", "b", "c"]), "a, b i c");
+        assert_eq!(in_(Language::Ko, &["a", "b", "c"]), "a, b 및 c");
     }
 
     #[test]
@@ -211,6 +212,7 @@ mod tests {
             Language::Ru,
             Language::Es,
             Language::Pl,
+            Language::Ko,
             Language::Pseudo,
         ] {
             for separator in [Separator::Comma, Separator::Dot, Separator::Sentence, Separator::Slash] {
@@ -267,6 +269,7 @@ mod tests {
         assert_eq!(chosen(None, windows(&["ru-RU", "en-US"])), Language::Ru);
         assert_eq!(chosen(None, windows(&["es-CL", "en-US"])), Language::Es);
         assert_eq!(chosen(None, windows(&["pl-PL", "en-US"])), Language::Pl);
+        assert_eq!(chosen(None, windows(&["ko-KR", "en-US"])), Language::Ko);
         assert_eq!(chosen(None, windows(&[])), Language::En);
         assert_eq!(chosen(Some("en"), windows(&["zh-CN"])), Language::En);
         assert_eq!(chosen(Some(" zh-CN "), windows(&["en-US"])), Language::ZhHans);
